@@ -1,0 +1,9 @@
+# 合并进已有表。假设 codex 是已配置且支持 codex-auto-review 的上游。
+[routes]
+"codex-auto-review" = ["deepseek", "codex"]
+
+[upstreams.deepseek]
+base_url = "https://api.deepseek.com"
+api_key = "REPLACE_WITH_DEEPSEEK_API_KEY"
+allowed_models = ["codex-auto-review"]
+model_map = { "codex-auto-review" = "deepseek-flash" }

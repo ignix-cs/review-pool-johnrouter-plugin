@@ -1,0 +1,5 @@
+# 只有无法固定 Codex 审批模型名时才需要这个进程。
+[plugins.guardian_alias]
+url = "http://127.0.0.1:17831"
+hooks = ["before_request"]
+on_error = "fail_closed"

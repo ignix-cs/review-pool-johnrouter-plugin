@@ -1,0 +1,10 @@
+# 与 pool.toml 二选一。备用上游 codex 需要已存在。
+[routes]
+"codex-auto-review" = ["group:reviewers", "codex"]
+
+[upstreams.deepseek]
+group = "reviewers"
+base_url = "https://api.deepseek.com"
+api_key = "REPLACE_WITH_DEEPSEEK_API_KEY"
+allowed_models = ["codex-auto-review"]
+model_map = { "codex-auto-review" = "deepseek-flash" }
